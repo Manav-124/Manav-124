@@ -20,6 +20,17 @@ Working at the intersection of firmware, electronics and software test automatio
 | **[Signal Lab](https://github.com/Manav-124/signal-lab)** | Portable C11 DSP, circular-buffer FIR filtering, RMS and frequency analysis | Compile with strict warnings and run the sensor simulation |
 | **[pySerial Bench](https://github.com/Manav-124/pyserial-bench)** | Upstream pySerial fork with a binary serial-loopback diagnostic | Try the virtual serial port and inspect failure-handling tests |
 
+## Engineering labs
+
+Each Python lab includes a sample capture or configuration, expected results and a self-test. Try `python3 lab.py --test` from any lab folder.
+
+| Question | Tools |
+| --- | --- |
+| Can the clock meet the timing target? | [uart-timing](https://github.com/Manav-124/uart-timing) · [pwm-planner](https://github.com/Manav-124/pwm-planner) · [pulse-meter](https://github.com/Manav-124/Manav-124/tree/main/labs/pulse-meter) |
+| Will the bus or buffer fill up? | [can-load](https://github.com/Manav-124/can-load) · [fifo-sizing](https://github.com/Manav-124/fifo-sizing) · [frame-gaps](https://github.com/Manav-124/Manav-124/tree/main/labs/frame-gaps) |
+| Are the sensor readings reliable? | [adc-linearity](https://github.com/Manav-124/adc-linearity) · [edge-debounce](https://github.com/Manav-124/edge-debounce) |
+| Where does the power go, and when does temperature cross a limit? | [rail-budget](https://github.com/Manav-124/rail-budget) · [soak-watch](https://github.com/Manav-124/Manav-124/tree/main/labs/soak-watch) |
+
 ## Technical toolkit
 
 | Area | Technologies and concepts |
